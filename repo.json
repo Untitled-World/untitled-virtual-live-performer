@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-virtual-live-performer",
+  "kind": "virtual_live",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-performer/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-performer/",
+  "status": "planned"
+}
