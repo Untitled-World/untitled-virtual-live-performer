@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "m_normal_walk_03",
+  "isUseMotionOut": 1,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_loop",
+      "length": 0.5666670799255371,
+      "fadeTime": 0.5
+    }
+  ]
+}
