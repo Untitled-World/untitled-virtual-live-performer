@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "m_tsukasa_trun_01",
+  "isUseMotionOut": 0,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_in",
+      "length": 4.333333492279053,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 1,
+      "motionName": "motion_out",
+      "length": 2.083333969116211,
+      "fadeTime": 0.5
+    }
+  ]
+}

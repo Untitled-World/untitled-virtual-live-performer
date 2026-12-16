@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "w_happy_wait_01_r",
+  "isUseMotionOut": 0,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_in",
+      "length": 3.8666672706604004,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 1,
+      "motionName": "motion_loop",
+      "length": 13.916666984558105,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 2,
+      "motionName": "motion_out",
+      "length": 2.3500003814697266,
+      "fadeTime": 0.5
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "w_pure_nob_01",
+  "isUseMotionOut": 0,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_in",
+      "length": 4.000000476837158,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 1,
+      "motionName": "motion_out",
+      "length": 1.583333969116211,
+      "fadeTime": 0.5
+    }
+  ]
+}

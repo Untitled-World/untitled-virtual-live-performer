@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "w_normal_lookright_02",
+  "isUseMotionOut": 0,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_in",
+      "length": 6.500000476837158,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 1,
+      "motionName": "motion_out",
+      "length": 1.8166675567626953,
+      "fadeTime": 0.5
+    }
+  ]
+}
