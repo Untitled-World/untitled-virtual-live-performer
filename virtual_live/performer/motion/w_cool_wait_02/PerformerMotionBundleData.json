@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7314515338139568995
+  },
+  "m_Name": "PerformerMotionBundleData",
+  "assetName": "w_cool_wait_02",
+  "isUseMotionOut": 0,
+  "motionBundleDatas": [
+    {
+      "index": 0,
+      "motionName": "motion_in",
+      "length": 3.8666672706604004,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 1,
+      "motionName": "motion_loop",
+      "length": 11.90000057220459,
+      "fadeTime": 0.5
+    },
+    {
+      "index": 2,
+      "motionName": "motion_out",
+      "length": 2.4000015258789062,
+      "fadeTime": 0.5
+    }
+  ]
+}
